@@ -1,0 +1,281 @@
+
+body{
+    background:rgb(250,250,250);
+    width:100vw;
+ }
+ .flex{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+ }
+ .liste{
+    border:solid 1px rgb(230,230,230);
+    line-height:40px;
+   
+ }
+ .liste div{
+    
+   font-weight:500;
+   color:rgba(20,20,80,.7);
+   animation: aff 1s both;
+   border-left:solid 1px rgb(216, 209, 209);
+   
+ }
+ 
+ .entete_liste2 div{
+  
+   line-height:40px;
+   border-top:solid 1px rgb(230,230,230);
+   border-bottom:solid 1px rgb(230,230,230);
+  font-size:16px;
+   color:rgb(65, 72, 87);
+   font-weight: 800;
+   font-family:georgia, Brush Script Std, cursive;
+ 
+ }
+ .liste2 div i{
+       color:rgb(109, 99, 99);
+  font-size:20px
+ }
+ .liste2 div:nth-child(6):hover i{
+     color:rgb(41, 41, 179);
+     font-size:24px;
+     transition:.2s;
+ }
+ 
+
+ .liste2{
+  border-bottom:solid 2px rgb(230,230,230);
+  line-height:40px;
+ 
+}
+
+.liste2 div{
+  
+ font-weight:500;
+ color:rgba(20,20,80,.7);
+ animation: aff 1s both;
+ 
+}
+.liste2 div i{
+  color:rgb(109, 99, 99);
+font-size:20px
+}
+.liste2 div:nth-child(5):hover i{
+color:rgb(41, 41, 179);
+font-size:24px;
+transition:.2s;
+}
+
+
+
+
+
+
+
+
+
+
+.liste3{
+  border-bottom:solid 1px rgb(139, 135, 135);
+  line-height:50px;
+ 
+}
+.liste3 div{
+  
+ font-weight:500;
+ color:rgba(20,20,80,.7);
+ animation: aff 1s both;
+ line-height:55px;
+ 
+}
+
+.entete_liste3 div{
+
+ line-height:40px;
+ border-top:solid 1px rgb(230,230,230);
+ border-bottom:solid 1px rgb(230,230,230);
+font-size:16px;
+ color:white;
+ font-weight: 800;
+ font-family:georgia, Brush Script Std, cursive;
+
+}
+.liste3 div i{
+  color:rgb(109, 99, 99);
+font-size:20px
+}
+ 
+
+.test1::-webkit-scrollbar {width:; height: 3px; background:rgb(63, 63, 70);}
+.test1::-webkit-scrollbar-thumb {background-color:#8f6e6e ; border: none;}
+
+.test2::-webkit-scrollbar {width:; height: 3px; background:rgb(63, 63, 70);}
+.test2::-webkit-scrollbar-thumb {background-color:#776767 ; border: none}
+
+ 
+.liste3 div{
+
+font-weight:500;
+color:white;
+animation: aff 1s both;
+
+}
+
+
+.liste3 div i{
+color:rgb(109, 99, 99);
+font-size:20px
+}
+.liste3 div:nth-child(5):hover i{
+color:white;
+font-size:24px;
+transition:.2s;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ .entete_liste div{
+  border-right:solid 1px rgb(230,230,230);
+  line-height:40px;
+  border-right:solid 1px rgb(230,230,230);
+  border-top:solid 1px rgb(230,230,230);
+  border-bottom:solid 1px rgb(230,230,230);
+  font-weight:bold;font-size:18px;
+  padding:0px;
+  color:white;
+  font-size:16px
+
+}
+ .cercle{
+    border-radius:50%;
+    width:20px;
+    height:20px;
+    float:left;
+    margin-left:5px; margin-right:5px;margin-top:5px
+ }
+ .gl-enter-active {
+ transition: 1s cubic-bezier(.23,.66,.08,.93) ;
+ transform: translateX(0px)
+ }
+ .gl-enter {
+ opacity: 0;
+ transform: translateX(500px)
+ 
+ }
+ .gl2-enter-active , .gl2-leave-active {
+ transition: 1s cubic-bezier(.23,.66,.08,.93) ;
+ transform: translatey(0px)
+ }
+ .gl2-enter , .gl2-leave{
+ opacity: 0;
+ transform: translatey(-50px)
+ 
+ }
+ 
+ #approvisionnement{
+   font-weight:700;
+   color:rgb(223, 116, 116)
+ }
+ .button{
+   background:none;
+   border:;
+   font-size:40px;
+   font-weight:700;
+   color:rgb(50,50,200);
+ }
+ .nombre{
+   border:;
+   width:70px;
+   font-size:18px;
+   font-weight:700;
+   color:rgb(50,50,200);
+ 
+ }
+ 
+ .form1  label{
+   font-weight:500;
+   margin-top:15px;
+   font-family:georgia, Brush Script Std, cursive;
+   color:rgba(100,100,120,.9);
+   margin-bottom:0px
+ }
+ .form2  label{
+    font-weight:500;
+    margin-top:15px;
+    font-family:georgia, Brush Script Std, cursive;
+    color:rgba(100,100,120,.9);
+    margin-bottom:0px;
+ }
+ 
+ 
+ .form2 input{
+      background:rgb(240,240,250);
+ }
+ 
+ .form2 select{
+    background:rgb(240,240,250);
+ }
+ 
+ input[type="file"]{
+   border:none
+ }
+ 
+ .notif{
+   background:white;
+   width:400px;
+   height:48px;
+   position:fixed;
+   border-radius:5px;
+   top:0;
+   left:0;
+   font-weight:600;
+   animation: notif 5s both;
+   color:green ;
+ }
+ 
+ @keyframes notif {
+   0% {
+       transform: translatey(-100px);
+       opacity: 0;
+   }
+ 
+   20% {
+       transform: translatey(0px);
+       opacity: 1000;
+   }
+ 
+   60% {
+       transform: translatey(0px)
+   }
+ 
+   100% {
+       transform: translatey(-100px)
+   
+   }
+ 
+ }
+ 
+ @keyframes aff {
+   0% {
+       color:rgba(255, 255, 255, 0)
+   }
+ 
+   100% {
+       
+   }
+ 
+ 
+ }

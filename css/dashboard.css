@@ -1,0 +1,63 @@
+body{
+    background:rgb(245,245,245);
+    
+}
+.flex{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+.box{
+    height:200px;
+    width:100%;
+    box-shadow:1px 1px 25px rgb(195, 182, 182);
+    padding:10px
+    ;font-weight:600;
+    background:white;
+    margin-bottom:25px;
+ 
+   
+}
+.box1{
+
+  
+}
+.box2{
+
+
+}
+.box3{
+
+}
+
+.dash_btn{
+    float:left;
+    margin-right:20px;
+}
+
+.liste{
+   width:98%;background:white
+
+}
+.liste div{
+   
+   border-bottom:solid 2px rgb(200,200,250);
+   border-right:0px;
+   height:30px
+}
+.liste div:nth-child(3){
+   border-right:solid 1px rgb(200,200,250);
+}
+#dashboard{
+   font-weight:700;
+   color:rgb(223, 116, 116)
+  
+}
+.sp div .box span{
+   color:rgb(280,80,180);
+   font-size:35px;
+   margin-top:50px;
+   font-family: cursive;
+   font-style:oblique;
+  
+}

@@ -1,0 +1,22 @@
+# Pour réécrire les noms des pages
+Options +FollowSymlinks -MultiViews
+RewriteEngine on
+ 
+ 
+# Sauf répertoire, supprimez la barre oblique
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^([^/]+)/$ http://localhost/gpi/$1 [R=301,L]
+ 
+# Rediriger les pages .php vers une URL sans extension
+RewriteCond %{THE_REQUEST} ^(.+)\.php([#?][^\ ]*)?\ HTTP/
+RewriteRule ^(.+)\.php$ http://localhost/gpi/$1 [R=301,L]
+ 
+# Ajouter une extension si le fichier php existe
+RewriteCond %{REQUEST_FILENAME}\.php -f
+RewriteRule ^(.*)$ $1.php [L]
+ 
+ErrorDocument 401 http://localhost/gpi/error.php
+ErrorDocument 402 http://localhost/gpi/error.php
+ErrorDocument 403 http://localhost/gpi/error.php
+ErrorDocument 404 http://localhost/gpi/error.php
